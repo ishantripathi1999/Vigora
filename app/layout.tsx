@@ -22,7 +22,7 @@ export default function RootLayout({
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />
-        <ExhibitionPopup />
+        {/* <ExhibitionPopup /> */}
       </body>
     </html>
   );
